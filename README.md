@@ -55,12 +55,12 @@ npm install
 Install git hooks (optional)
 
 ```bash
-npm run git:hooks
+npm run setup:husky
 ```
 
 ### Development
 
-To run the application in `development` mode run:
+To run the application in `development` mode run: (NOTE: this will not work unless at least mongodb is running first by doing `docker compose up -d mongodb`)
 
 ```bash
 npm run dev
